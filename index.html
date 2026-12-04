@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roman Gurung – Lead Java Full Stack Developer</title>
+<meta name="description" content="Lead Java Full Stack Developer with 12+ years building enterprise microservices, cloud platforms and Angular/React front ends.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F4F8; --surface:#FFFFFF; --ink:#16203A; --muted:#55607A; --line:#D9DEE8;
+  --accent:#C2410C; --accent-ink:#FFFFFF; --blue:#1E3A8A; --code-bg:#16203A; --code-ink:#E6EAF5;
+  --k:#FFB36B; --t:#8FB4FF; --s:#A5E3B5; --c:#8590AB;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1524; --surface:#161E33; --ink:#E8ECF6; --muted:#9AA5C0; --line:#2A3452;
+    --accent:#FB923C; --accent-ink:#1A1205; --blue:#9DB7FF; --code-bg:#0A0F1C; --code-ink:#E6EAF5;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1524; --surface:#161E33; --ink:#E8ECF6; --muted:#9AA5C0; --line:#2A3452;
+  --accent:#FB923C; --accent-ink:#1A1205; --blue:#9DB7FF; --code-bg:#0A0F1C; --code-ink:#E6EAF5;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+header.top nav{display:flex;gap:22px;flex-wrap:wrap}
+header.top a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+header.top a:hover{color:var(--accent)}
+.theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:48px 0 72px}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.04;letter-spacing:-.03em;margin:0 0 20px;font-weight:700}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:30em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{filter:brightness(1.07)}
+pre.code{margin:0;background:var(--code-bg);color:var(--code-ink);border-radius:10px;padding:26px 28px;font:400 14.5px/1.75 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;box-shadow:0 0 0 1px var(--line)}
+pre.code .k{color:var(--k)}pre.code .t{color:var(--t)}pre.code .s{color:var(--s)}pre.code .c{color:var(--c)}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+section h2{font-size:30px;letter-spacing:-.02em;margin:0 0 28px;line-height:1.2}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{margin:0 0 14px;max-width:34em}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.fact b{display:block;font-size:26px;letter-spacing:-.02em}
+.fact span{color:var(--muted);font-size:14px}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.group{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:20px 22px}
+.group h3{margin:0 0 12px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{font:500 13px "JetBrains Mono",ui-monospace,monospace;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.job{position:relative;padding:0 0 44px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-34px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job h3{margin:0;font-size:22px;letter-spacing:-.01em}
+.job .meta{color:var(--muted);font-size:15px;margin:2px 0 14px}
+.job ul{margin:0 0 14px;padding-left:20px;max-width:46em}
+.job li{margin-bottom:6px}
+.job .stack{font:400 13px/1.6 "JetBrains Mono",ui-monospace,monospace;color:var(--muted)}
+
+.contact p{max-width:34em;color:var(--muted);margin:0 0 22px}
+footer{padding:36px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+
+@media (max-width:820px){
+  .hero,.about{grid-template-columns:1fr;gap:32px}
+  .hero{padding-top:24px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Roman Gurung</h1>
+        <p class="lead">Lead Java full stack developer. I build and modernize enterprise microservices, cloud platforms and Angular or React front ends for banking, healthcare and insurance teams.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn" href="#experience">See experience</a>
+        </div>
+      </div>
+<pre class="code" aria-label="Java record describing Roman Gurung"><span class="k">public record</span> <span class="t">Developer</span>(
+    <span class="t">String</span> name,
+    <span class="t">String</span> role,
+    <span class="t">int</span> yearsExperience,
+    <span class="t">List&lt;String&gt;</span> stack
+) {}
+
+<span class="t">Developer</span> me = <span class="k">new</span> <span class="t">Developer</span>(
+    <span class="s">"Roman Gurung"</span>,
+    <span class="s">"Lead Java Full Stack Developer"</span>,
+    <span class="s">12</span>,
+    <span class="t">List</span>.of(<span class="s">"Java 21"</span>, <span class="s">"Spring Boot"</span>,
+            <span class="s">"Kafka"</span>, <span class="s">"AWS"</span>, <span class="s">"Kubernetes"</span>,
+            <span class="s">"Angular"</span>, <span class="s">"React"</span>)
+);</pre>
+    </div>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <div>
+          <p>I have spent over twelve years designing, developing, deploying and maintaining enterprise Java and J2EE applications. My work spans the full stack: Spring Boot services and APIs, relational and NoSQL data, cloud infrastructure, and the Angular and React interfaces on top.</p>
+          <p>Recently I have led Java upgrades from 8 through to 21, moved legacy services onto cloud-native architectures, and connected Java services to machine learning models. I also mentor junior developers and run code reviews.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>12+</b><span>years in Java and J2EE</span></div>
+          <div class="fact"><b>4</b><span>industries: banking, healthcare, insurance, e-commerce</span></div>
+          <div class="fact"><b>3</b><span>clouds: AWS, Azure, GCP</span></div>
+          <div class="fact"><b>8 to 21</b><span>Java versions migrated</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="group"><h3>Java and backend</h3><ul class="chips">
+          <li>Java 8/11/17/21</li><li>Spring Boot</li><li>Spring MVC</li><li>Spring Data JPA</li><li>Spring Security</li><li>Spring Cloud</li><li>Spring Batch</li><li>WebFlux</li><li>Hibernate</li><li>MyBatis</li><li>Kotlin</li><li>Python</li></ul></div>
+        <div class="group"><h3>Microservices and APIs</h3><ul class="chips">
+          <li>REST</li><li>SOAP</li><li>JAX-RS</li><li>JAX-WS</li><li>GraphQL</li><li>JWT</li><li>OAuth 2.0</li><li>Swagger</li><li>Eureka</li><li>Zuul</li></ul></div>
+        <div class="group"><h3>Front end</h3><ul class="chips">
+          <li>Angular 8–18</li><li>React 16–18</li><li>TypeScript</li><li>JavaScript ES6+</li><li>Redux</li><li>Node.js</li><li>Angular Material</li><li>Bootstrap</li><li>HTML5</li><li>CSS3</li></ul></div>
+        <div class="group"><h3>Cloud</h3><ul class="chips">
+          <li>AWS: EC2, S3, Lambda, ECS, RDS, DynamoDB, SQS, SNS</li><li>Azure: AKS, Functions, APIM, Logic Apps</li><li>GCP: GKE, BigQuery, Pub/Sub, Dataflow</li></ul></div>
+        <div class="group"><h3>DevOps</h3><ul class="chips">
+          <li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li><li>Terraform</li><li>CloudFormation</li><li>Ansible</li><li>Maven</li><li>Gradle</li><li>Git</li></ul></div>
+        <div class="group"><h3>Messaging and data</h3><ul class="chips">
+          <li>Kafka</li><li>RabbitMQ</li><li>ActiveMQ</li><li>IBM MQ</li><li>Oracle</li><li>MySQL</li><li>PostgreSQL</li><li>SQL Server</li><li>MongoDB</li><li>Cassandra</li><li>Redis</li><li>DynamoDB</li></ul></div>
+        <div class="group"><h3>Testing and observability</h3><ul class="chips">
+          <li>JUnit 4/5</li><li>Mockito</li><li>Spock</li><li>Jest</li><li>Cypress</li><li>JMeter</li><li>ELK</li><li>Grafana</li><li>Splunk</li><li>DataDog</li><li>New Relic</li></ul></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li class="job">
+          <h3>Lead Java Full Stack Developer, Webster Bank</h3>
+          <p class="meta">Jan 2024 to present. New York, NY (remote)</p>
+          <ul>
+            <li>Migrated applications from Java 8 to 11, 17 and 21, keeping them compatible and faster.</li>
+            <li>Built REST and SOAP APIs with Spring Boot, WebFlux, JAX-RS and JAX-WS, secured with JWT and OAuth2.</li>
+            <li>Converted legacy Node.js services to Java JAX-WS REST APIs.</li>
+            <li>Designed AWS serverless and container architectures, automated with Terraform, CloudFormation and CDK; ran microservices on EKS, AKS and GKE.</li>
+            <li>Served TensorFlow, PyTorch and ONNX models from Spring Boot APIs for real-time inference.</li>
+            <li>Led Angular and React front-end work and mentored junior developers.</li>
+          </ul>
+          <p class="stack">Java 21, Spring Boot, Angular, React, AWS, Azure, GCP, Docker, Kubernetes, Jenkins, Terraform</p>
+        </li>
+        <li class="job">
+          <h3>Senior Java Full Stack Developer, HCA Healthcare</h3>
+          <p class="meta">Sep 2019 to Dec 2023. Nashville, TN (hybrid)</p>
+          <ul>
+            <li>Built Spring Boot microservices using Kafka, RabbitMQ and Cassandra, including a message retry mechanism for downstream resilience.</li>
+            <li>Integrated services with AWS API Gateway, ECS and Lambda; replaced JMS with SQS.</li>
+            <li>Moved CloudFormation templates to Terraform and deployed to Elastic Beanstalk, ECS and OpenShift.</li>
+            <li>Built Angular and React single-page apps with reactive forms, lazy-loaded routes and Redux.</li>
+            <li>Set up Jenkins pipelines and GitHub Actions for automated microservice deployment.</li>
+          </ul>
+          <p class="stack">Java 8/11, Spring Boot, Kafka, Cassandra, AWS, Angular, React, Terraform, OpenShift</p>
+        </li>
+        <li class="job">
+          <h3>Senior Java Developer, State Farm Insurance</h3>
+          <p class="meta">Jul 2016 to Aug 2019. Bloomington, IL</p>
+          <ul>
+            <li>Built policy administration modules covering creation, endorsements, renewals and cancellations.</li>
+            <li>Implemented claims workflows with Spring Batch and microservices, integrated through REST and SOAP.</li>
+            <li>Wrote premium calculation engines using Streams, lambdas and Optional.</li>
+            <li>Connected underwriting and risk systems over Kafka and ActiveMQ to automate eligibility checks.</li>
+            <li>Automated AWS and Azure environments with Terraform and ARM templates.</li>
+          </ul>
+          <p class="stack">Java, Spring Boot, Spring Batch, Hibernate, Kafka, IBM MQ, Couchbase, Oracle, AWS</p>
+        </li>
+        <li class="job">
+          <h3>Java Developer, eBay</h3>
+          <p class="meta">Aug 2013 to Jun 2016. San Jose, CA</p>
+          <ul>
+            <li>Built secure, high-volume transaction services with multithreading and transaction management.</li>
+            <li>Developed Spring Boot and Spring Cloud microservices exposing REST APIs with JWT and OAuth2.</li>
+            <li>Designed persistence with Hibernate and Oracle; documented designs in UML.</li>
+            <li>Wrote unit tests with JUnit and Mockito.</li>
+          </ul>
+          <p class="stack">Java, J2EE, Spring, Hibernate, Struts, Oracle, WebLogic</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p style="margin:0"><strong>Bachelor of Science, Computer Science</strong><br>Tribhuvan University, 2012</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>I am open to Java and full stack roles. The quickest way to reach me is email or LinkedIn.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:roman.gurungcontact@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/roman-gurung-642781308" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/YOUR-GITHUB-USERNAME" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Roman Gurung. Arlington, TX.</footer>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s);}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
